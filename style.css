@@ -1,0 +1,44 @@
+body {
+    font-family: Arial;
+    background: #121212;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    margin: 30px;
+}
+
+textarea {
+    width: 80%;
+    height: 100px;
+    margin-top: 20px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.info {
+    margin-top: 20px;
+}
+
+button {
+    margin: 10px;
+    padding: 10px;
+    cursor: pointer;
+    background: #ff9800;
+    border: none;
+    color: white;
+}
+
+/* Highlighting */
+.correct {
+    color: lightgreen;
+}
+
+.wrong {
+    color: red;
+}
+
+span {
+    font-size: 18px;
+}
